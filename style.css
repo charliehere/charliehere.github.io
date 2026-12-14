@@ -82,3 +82,9 @@ h4{margin:0 0 4px;font-size:15px;color:var(--accent);font-family:var(--mono);fon
   .link{padding-top:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.game-feature{border-left:3px solid var(--green)}
+.game-feature .desc{color:#c9d5e8;margin:0 0 16px;max-width:760px}
+.trailer{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;border:1px solid var(--line)}
+.caption{font-family:var(--mono);font-size:13px;color:var(--muted);margin:10px 0 0}
+.solo{margin-top:20px}
